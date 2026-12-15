@@ -53,16 +53,16 @@ D. Implementation and Results
 For data transfers, I used movzx for byte_value and word_value into rax and rbx, and mov for dword_value, qword_value, first_number, and second_number, then stored them into the .bss variables. For arithmetic, I used add, sub, imul on first_number and second_number, div after clearing rdx with xor rdx, rdx so rdx:rax held the dividend, and add for signed_number plus second_number.
 
 Results:
-`out_byte`: expected '0x2A'
-`out_word`: expected '0x1234'
-`out_dword`: expected '0x12345678'
-`out_qword`: expected '0x1122334455667788'
-`add_result` (125 + 8): expected '133'
-`sub_result` (125 - 8): expected '117'
-`mul_result` (125 * 8): expected '1000'
-`div_quotient` (125 / 8): expected '15'
-`div_remainder` (125 % 8): expected '5' 
-`signed_result` (-37 + 8): expected '-29' 
+out_byte: expected 0x2A
+out_word: expected 0x1234
+out_dword: expected 0x12345678
+out_qword: expected 0x1122334455667788
+add_result (125 + 8): expected 133
+sub_result (125 - 8): expected 117
+mul_result (125 * 8): expected 1000
+div_quotient (125 / 8): expected 15
+div_remainder (125 % 8): expected 5 
+signed_result (-37 + 8): expected -29 
 
  
 E. Instructions to Assemble and Run
