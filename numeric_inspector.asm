@@ -1,3 +1,4 @@
+; Lizogubova Anastassiya IT - 2808
 section .data
     ; Part A
     byte_value    db 0x2A                 
