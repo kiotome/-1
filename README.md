@@ -39,7 +39,7 @@ signed_result (-37 + 8): expected -29, actual: [insert from SASM]
 
  
 E. Instructions to Assemble and Run
-Open SASM, set the mode to x86-64 with NASM selected, open src/numeric_inspector.asm, build and run the program (or step through with the debugger), and check the register and memory panes to verify the results.
+Open SASM, set the mode to x86-64 with NASM selected, open, build and run the program (or step through with the debugger), and check the register and memory panes to verify the results.
 
 F. Reflection
 Working on this assignment showed me how much a high-level language hides. Even basic math like division needs proper register setup (xor rdx, rdx before div) and careful operand sizes so there is no garbage in the upper bits.
